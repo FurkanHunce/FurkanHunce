@@ -17,7 +17,7 @@
 - 🚀 **[TEKNOFEST](https://www.teknofest.org)** proje yöneticisi
 - 🛠️ Ağırlıklı backend geliştiren bir full stack developer'ım — .NET/C# ekosisteminde, DevExpress/DevExtreme ile zengin arayüzler kuruyorum
 - 📱 Web ve mobil uygulama geliştirme — Next.js, React Native (Expo), PostgreSQL
-- 🔁 CI/CD ve deployment süreçlerinin yönetimi — Docker, Nginx, Cloudflare
+- 🔁 CI/CD ve tag tabanlı release yönetimi — Azure, Docker, Nginx, Cloudflare
 - 🎓 İstinye Üniversitesi — Yazılım Mühendisliği mezunu
 - 📍 İstanbul, Türkiye
 - 🌐 Portfolyo: [hunce.com.tr](https://www.hunce.com.tr)
@@ -57,6 +57,7 @@
 **🚀 CI/CD & Deployment**
 <p>
   <img src="https://img.shields.io/badge/CI%2FCD-16A34A?style=for-the-badge" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure" />
   <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
   <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" alt="Caddy" />
