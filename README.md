@@ -17,6 +17,7 @@
 - 🚀 **[TEKNOFEST](https://www.teknofest.org)** proje yöneticisi
 - 🛠️ Ağırlıklı backend geliştiren bir full stack developer'ım — .NET/C# ekosisteminde, DevExpress/DevExtreme ile zengin arayüzler kuruyorum
 - 🔁 İş yerinde CI/CD ve yayına alma (deployment) süreçlerini otomatik ya da elle yürütüyorum
+- 📱 Kendi projelerimde mobilde React Native (Expo), webde Next.js, veritabanında PostgreSQL ve pgvector, yayında Docker ve Cloudflare kullanıyorum
 - 🎓 İstinye Üniversitesi — Yazılım Mühendisliği mezunu
 - 📍 İstanbul, Türkiye
 - 🌐 Portfolyo: [hunce.com.tr](https://www.hunce.com.tr)
@@ -34,6 +35,7 @@
   <img src="https://img.shields.io/badge/REST%20API-4B5563?style=for-the-badge" />
   <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
 </p>
 
@@ -61,6 +63,7 @@
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
   <img src="https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="xUnit" />
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Loki" />
   <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
 </p>
 
