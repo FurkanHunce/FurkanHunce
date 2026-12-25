@@ -19,6 +19,7 @@
 - 📱 Web ve mobil uygulama geliştirme — Next.js, React Native (Expo), PostgreSQL
 - 🔁 CI/CD ve tag tabanlı release yönetimi — Azure, Docker, Nginx, Cloudflare
 - 💳 ERP entegrasyonu, ödeme ve faturalama süreçleri (e-fatura, gider pusulası) — Logo ERP, NetBT
+- 📋 Yazılım süreç kalitesi — SPICE (ISO/IEC 15504)
 - 🎓 İstinye Üniversitesi — Yazılım Mühendisliği mezunu
 - 📍 İstanbul, Türkiye
 - 🌐 Portfolyo: [hunce.com.tr](https://www.hunce.com.tr)
@@ -102,6 +103,7 @@
   <img src="https://img.shields.io/badge/e--Fatura-0F766E?style=for-the-badge" alt="e-Fatura" />
   <img src="https://img.shields.io/badge/Gider%20Pusulas%C4%B1-0F766E?style=for-the-badge" alt="Gider Pusulası" />
   <img src="https://img.shields.io/badge/%C3%96deme%20Sistemleri-0F766E?style=for-the-badge" alt="Ödeme Sistemleri" />
+  <img src="https://img.shields.io/badge/SPICE-ISO%2FIEC%2015504-1E3A8A?style=for-the-badge" alt="SPICE (ISO/IEC 15504)" />
 </p>
 
 - 💰 Net-Brüt Maaş Hesaplama Sistemi
