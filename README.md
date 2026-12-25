@@ -120,7 +120,7 @@
 
 <div align="center">
 
-![Profil Görüntülenme](https://komarev.com/ghpvc/?username=FurkanHunce&label=Profil%20Görüntülenmesi&color=00ffa3&style=for-the-badge)
+![Profil Görüntülenme](https://komarev.com/ghpvc/?username=FurkanHunce-profil&label=Profil%20Görüntülenmesi&color=00ffa3&style=for-the-badge)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffa3,50:7c3aed,100:070711&height=100&section=footer" width="100%" />
 
