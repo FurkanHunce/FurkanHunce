@@ -16,8 +16,8 @@
 - 🔬 **[TÜBİTAK](https://www.tubitak.gov.tr)** (1501, 1507) projelerinde aktif görev
 - 🚀 **[TEKNOFEST](https://www.teknofest.org)** proje yöneticisi
 - 🛠️ Ağırlıklı backend geliştiren bir full stack developer'ım — .NET/C# ekosisteminde, DevExpress/DevExtreme ile zengin arayüzler kuruyorum
-- 🔁 İş yerinde CI/CD ve yayına alma (deployment) süreçlerini otomatik ya da elle yürütüyorum
-- 📱 Kendi projelerimde mobilde React Native (Expo), webde Next.js, veritabanında PostgreSQL ve pgvector, yayında Docker ve Cloudflare kullanıyorum
+- 🔁 CI/CD ve deployment — geliştirdiğim projeleri canlıya da ben alıyorum
+- 📱 Kendi projelerim — React Native (Expo), Next.js, PostgreSQL, Docker, Cloudflare
 - 🎓 İstinye Üniversitesi — Yazılım Mühendisliği mezunu
 - 📍 İstanbul, Türkiye
 - 🌐 Portfolyo: [hunce.com.tr](https://www.hunce.com.tr)
