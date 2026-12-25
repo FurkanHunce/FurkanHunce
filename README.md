@@ -17,7 +17,7 @@
 - 🚀 **[TEKNOFEST](https://www.teknofest.org)** proje yöneticisi
 - 🛠️ Ağırlıklı backend geliştiren bir full stack developer'ım — .NET/C# ekosisteminde, DevExpress/DevExtreme ile zengin arayüzler kuruyorum
 - 📱 Web ve mobil uygulama geliştirme — Next.js, React Native (Expo), PostgreSQL
-- 🔁 CI/CD ve tag tabanlı release yönetimi — Azure, Docker, Cloudflare
+- 🔁 CI/CD ve tag tabanlı release yönetimi — Azure, Docker, Nginx, Cloudflare
 - 💳 ERP entegrasyonu, ödeme ve faturalama süreçleri (e-fatura, gider pusulası) — Logo ERP, NetBT
 - 📋 Yazılım süreç kalitesi — SPICE (ISO/IEC 15504)
 - 🎓 İstinye Üniversitesi — Yazılım Mühendisliği mezunu
@@ -61,7 +61,9 @@
   <img src="https://img.shields.io/badge/CI%2FCD-16A34A?style=for-the-badge" alt="CI/CD" />
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" alt="Azure" />
   <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="xUnit" />
 </p>
 
 **🔧 Araçlar**
