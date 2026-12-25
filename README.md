@@ -16,6 +16,7 @@
 - 🔬 **[TÜBİTAK](https://www.tubitak.gov.tr)** (1501, 1507) projelerinde aktif görev
 - 🚀 **[TEKNOFEST](https://www.teknofest.org)** proje yöneticisi
 - 🛠️ Ağırlıklı backend geliştiren bir full stack developer'ım — .NET/C# ekosisteminde, DevExpress/DevExtreme ile zengin arayüzler kuruyorum
+- 🔁 İş yerinde CI/CD ve yayına alma (deployment) süreçlerini otomatik ya da elle yürütüyorum
 - 🎓 İstinye Üniversitesi — Yazılım Mühendisliği mezunu
 - 📍 İstanbul, Türkiye
 - 🌐 Portfolyo: [hunce.com.tr](https://www.hunce.com.tr)
@@ -32,17 +33,35 @@
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
   <img src="https://img.shields.io/badge/REST%20API-4B5563?style=for-the-badge" />
   <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
 </p>
 
-**💻 Frontend**
+**💻 Frontend & Mobil**
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/DevExtreme-0058A3?style=for-the-badge" />
   <img src="https://img.shields.io/badge/DevExpress-6236FF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
+</p>
+
+**🚀 CI/CD & Deployment**
+<p>
+  <img src="https://img.shields.io/badge/CI%2FCD-16A34A?style=for-the-badge" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" alt="Caddy" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="xUnit" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
 </p>
 
 **🔧 Araçlar**
@@ -60,6 +79,8 @@
 <p>
   <img src="https://img.shields.io/badge/Yapay%20Zeka-FF6F00?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Sinir%20A%C4%9Flar%C4%B1-FF6F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Vekt%C3%B6r%20Arama-FF6F00?style=for-the-badge" alt="Vektör Arama" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
   <img src="https://img.shields.io/badge/Sunucu%20Kurulumu-4B5563?style=for-the-badge" />
   <img src="https://img.shields.io/badge/VMware%20ESXi-607078?style=for-the-badge&logo=vmware&logoColor=white" />
 </p>
